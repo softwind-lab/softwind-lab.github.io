@@ -1,4 +1,4 @@
-/* 数字密室：米纸底 + 两版墨（钴蓝 / 珊瑚粉），取色同 App 默认墨组 */
+/* 数字大脑（2.0 之前叫数字密室，网址沿用 sudoku-escape）：米纸底 + 两版墨（钴蓝 / 珊瑚粉），取色同 App 默认墨组 */
 :root {
   --primary-color-rgb: 35, 66, 181;
   --primary-color: rgb(var(--primary-color-rgb));
@@ -81,7 +81,7 @@
   color: var(--bg-color);
 }
 
-/* Hero：左文右图 */
+/* Hero：左文右图（2.0 起是横版的商店头图） */
 .sudoku-escape .hero {
   background-image: none;
   padding-bottom: 4rem;
@@ -120,8 +120,8 @@
 }
 
 .sudoku-escape .hero-art {
-  flex: 0 0 34%;
-  max-width: 420px;
+  flex: 1 1 46%;
+  max-width: 640px;
   margin: 0;
 }
 
@@ -133,8 +133,26 @@
 
 @media (min-width: 48rem) {
   .sudoku-escape .hero-content {
-    max-width: 60%;
+    max-width: 50%;
   }
+}
+
+/* 两个商店按钮并排；Google Play 用描边，免得两个实心按钮抢眼 */
+.sudoku-escape .store-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.25rem;
+}
+
+.sudoku-escape .cta-appstore.cta-play {
+  background: var(--bg-color);
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+  padding: calc(0.65rem - 2px) calc(1.4rem - 2px);
+}
+
+.sudoku-escape .cta-appstore.cta-play:hover {
+  color: var(--primary-color);
 }
 
 /* 分隔线换成墨色，白底下的 #f0f0f0 在纸上看不见 */
@@ -148,7 +166,42 @@
   color: var(--accent-color);
 }
 
-/* 案件卡 */
+/* 怎么练：测 → 练 → 再测，三栏 */
+.sudoku-escape .step-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem 2rem;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.sudoku-escape .step-list li {
+  border-top: 4px solid var(--primary-color);
+  padding-top: 1rem;
+}
+
+.sudoku-escape .step-list .step-no {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--accent-color);
+}
+
+.sudoku-escape .step-list strong {
+  display: block;
+  font-size: 1.6rem;
+  color: var(--primary-color);
+  margin: 0.25rem 0 0.5rem;
+}
+
+.sudoku-escape .step-list p {
+  color: #444;
+  margin: 0;
+}
+
+/* 推理专题卡 */
 .sudoku-escape .cases {
   background-color: rgba(var(--primary-color-rgb), 0.05);
 }
@@ -164,8 +217,7 @@
   padding: 0;
   display: grid;
   gap: 1.5rem;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  max-width: 44rem;
+  grid-template-columns: repeat(3, 1fr);
 }
 
 .sudoku-escape .case-list li {
@@ -210,7 +262,7 @@
   color: #444;
 }
 
-/* 截图：竖屏 8 张，桌面 4 列、手机 2 列 */
+/* 截图：竖屏 7 张，桌面 4 列、手机 2 列 */
 .sudoku-escape .screenshot-grid {
   grid-template-columns: repeat(4, 1fr);
 }
@@ -230,11 +282,23 @@
 
   .sudoku-escape .hero-art {
     flex: none;
-    width: 70%;
+    width: calc(100% - 14px);
     margin-top: 1rem;
   }
 
+  .sudoku-escape .step-list,
+  .sudoku-escape .case-list {
+    grid-template-columns: 1fr;
+  }
+
   .sudoku-escape .screenshot-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 平板宽度：推理专题两列 */
+@media (min-width: 48.0625rem) and (max-width: 64rem) {
+  .sudoku-escape .case-list {
     grid-template-columns: repeat(2, 1fr);
   }
 }
