@@ -5,7 +5,7 @@
 Habits 是一款全球超 100 万用户选择、屡获 App Store 编辑推荐的习惯养成应用。通过种树式游戏化打卡，将目标与待办转化为可视化成长体验，支持个性化设置、智能提醒与数据统计，让坚持更轻松自然。
 
 下载方式：  
-[App Store 下载](https://apps.apple.com/app/habit-tracker-planner-habits/id1449410447)
+[App Store 下载](https://apps.apple.com/cn/app/habit-tracker-planner-habits/id1449410447)
 
 
 ## 功能特点

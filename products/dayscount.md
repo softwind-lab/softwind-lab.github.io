@@ -7,7 +7,7 @@ DaysCount 是一款拥有精美卡通卡片和桌面小组件的日期记录器�
 全球超过 100 万用户使用 DaysCount 记录重要时刻，让每一个值得纪念的日子都清晰可见。
 
 下载方式：  
-[App Store 下载](https://apps.apple.com/app/love-days-widget-dayscount/id1477486485)
+[App Store 下载](https://apps.apple.com/cn/app/love-days-widget-dayscount/id1477486485)
 
 ## 功能特点
 
@@ -71,6 +71,6 @@ DaysCount 是一款桌面日期记录工具，通过卡通卡片和桌面小组�
 
 - 官网：https://www.softwindlab.com
 - 产品页：https://www.softwindlab.com/products/dayscount
-- App Store：https://apps.apple.com/app/love-days-widget-dayscount/id1477486485
+- App Store：https://apps.apple.com/cn/app/love-days-widget-dayscount/id1477486485
 - 邮件：<softwindlab@gmail.com>
 - 隐私政策：https://www.softwindlab.com/privacy
