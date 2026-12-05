@@ -5,7 +5,7 @@
 TextPad 是一款基于 SwiftUI + SwiftData 构建的现代 macOS 文本处理应用。它超越传统记事本，集成了实时剪贴板监控、历史草稿管理、全局热键唤醒、动态 Dock 图标以及强大的文本清洗工具箱。App 采用 Carbon 热键 API 实现全局快捷键，利用 NSStatusBar 提供系统托盘菜单，并通过 SwiftData 进行本地持久化存储。整体设计追求极致的键盘效率与流畅的用户体验，适合开发者、写作人员以及任何需要高频处理文本信息的用户。
 
 下载方式：  
-[App Store 下载](https://apps.apple.com/app/text-pad/id6781201387)
+[App Store 下载](https://apps.apple.com/cn/app/text-pad/id6781201387)
 
 
 ## 功能特点

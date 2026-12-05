@@ -99,6 +99,7 @@
     <script type="text/javascript" src="/scripts/i18n.js"></script>
     <script type="text/javascript" src="/scripts/nav.js"></script>
     <script type="text/javascript" src="/scripts/ga.js"></script>
+    <script type="text/javascript" src="/scripts/appstore-cn.js"></script>
   </head>
   <body class="product-page sudoku-escape">
     <nav>
@@ -863,19 +864,6 @@
       if (/Android/i.test(navigator.userAgent)) {
         document.querySelectorAll("[data-nav-download]").forEach(function (a) {
           a.href = "https://play.google.com/store/apps/details?id=com.saharaying.sudo&utm_source=website&utm_campaign=product_page";
-        });
-      }
-
-      // 在中国大陆用电脑打开不带国家代码的 App Store 链接，苹果会跳到中国区的 Today 页，进不了产品页
-      // （2026-12-05 实测，别的 App 的链接也一样）。时区在中国大陆的访客改用 /cn/ 的链接，推广参数照留；
-      // 其余访客不动，苹果会按他们所在的地区打开产品页
-      var timeZone = "";
-      try {
-        timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-      } catch (e) {}
-      if (/^Asia\/(Shanghai|Urumqi|Chongqing|Chungking|Harbin)$/.test(timeZone)) {
-        document.querySelectorAll('a[href^="https://apps.apple.com/app/"]').forEach(function (a) {
-          a.href = a.href.replace("https://apps.apple.com/app/", "https://apps.apple.com/cn/app/");
         });
       }
     </script>

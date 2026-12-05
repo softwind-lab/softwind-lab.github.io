@@ -10,7 +10,7 @@ Apple 官方 16 次编辑推荐，品质认证。
 智能规划 × 数据复盘，让每一分钟都值得。
 
 下载方式：  
-[App Store 下载](https://apps.apple.com/app/coves-focus-timer/id1400641344)
+[App Store 下载](https://apps.apple.com/cn/app/coves-focus-timer/id1400641344)
 
 ## 功能特点
 
@@ -171,7 +171,7 @@ Coves 采用“计划 - 执行 - 复盘”闭环：用四象限规划任务优�
 
 - 官网：https://www.softwindlab.com
 - 产品页：https://www.softwindlab.com/products/coves/
-- App Store：https://apps.apple.com/app/coves-focus-timer/id1400641344
+- App Store：https://apps.apple.com/cn/app/coves-focus-timer/id1400641344
 - 邮件：<softwindlab@gmail.com>
 - 小红书：https://www.xiaohongshu.com/user/profile/66275f240000000003026bd5
 - Bilibili：https://space.bilibili.com/1622491561
