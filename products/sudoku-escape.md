@@ -9,7 +9,7 @@
 2.0 之前叫数字密室（Sudoku Escape）。
 
 下载方式：  
-[App Store 下载](https://apps.apple.com/app/id6821531855)  
+[App Store 下载](https://apps.apple.com/cn/app/id6821531855)  
 [Google Play 下载](https://play.google.com/store/apps/details?id=com.saharaying.sudo)  
 隐私政策：[数字大脑隐私政策](https://www.softwindlab.com/products/sudoku-escape/privacy)
 
