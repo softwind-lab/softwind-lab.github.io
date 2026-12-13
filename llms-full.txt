@@ -1,6 +1,6 @@
 # SoftwindLab Full Context
 
-Last updated: 2026-12-03
+Last updated: 2026-12-13
 Primary domain: https://www.softwindlab.com/
 Contact: mailto:softwindlab@gmail.com
 Privacy policy: https://www.softwindlab.com/privacy
@@ -111,6 +111,27 @@ SoftwindLab 是一个专注移动应用开发的独立产品工作室。
   - 支持 iPhone / iPad（iOS / iPadOS 18 及以上，iCloud 同步）和 Android 手机、平板（Android 9 及以上，系统备份）；简体中文与英文
 - Pricing model: 免费下载（脑力测试与复测、每日挑战、数独课程前 45 题、推理专题 001）；完整版一次买断，开放数独课程第 46–200 题与推理专题 002 起全部（含第一季后续上线的）。App Store 与 Google Play 的购买不互通。无广告、无订阅、不收集数据。
 - Audience: 想每天动动脑的人、数独爱好者、推理与侦探故事爱好者
+
+### 小药铃
+
+- URL: https://www.softwindlab.com/products/xiaoyaoling/
+- Markdown source: https://www.softwindlab.com/products/xiaoyaoling.md
+- App Store: 即将上架
+- Privacy policy: https://www.softwindlab.com/products/xiaoyaoling/privacy
+- Terms: https://www.softwindlab.com/products/xiaoyaoling/terms
+- Category: 健康 / 吃药提醒 / 家庭照护
+- Positioning: 给长辈用的吃药提醒和记录工具，到点提醒吃药，家人也放心。
+- Description: 按饭点和作息到点提醒吃药，记下每顿吃没吃；字大、按钮大，不用注册。和家人关联以后，家人能看到今天的药吃了没有，漏吃时收到通知。小药铃不是医疗服务，不提供用药建议，提醒内容由用户或家人录入。
+- Key features:
+  - 按饭点和作息提醒，饭后的药先问吃没吃饭，还没吃就等会儿再提醒
+  - 一顿一确认，记下每顿吃没吃，点错了能改
+  - 字跟着手机字号放大，按钮大，文案口语化
+  - 检查通知等设置、「响一下试试」；锁屏通知默认不显示药名
+  - 邀请码关联家人：家人查看吃药情况、收到漏吃药的通知（家人用 iPhone 时），帮长辈添加提醒（长辈确认后生效）
+  - 不用注册，没有广告，没有接入第三方 SDK；数据存在手机上，和家人一起用时才上传
+  - 支持 iPhone（iOS 15.1 及以上）；简体中文
+- Pricing model: 自己用一直免费。和家人一起用需要开通「家人协作」，按被照看的人算，一份管 2 位：连续包月 ¥15、连续包年 ¥98、只买一年 ¥98（不自动续费）；第 3 位起每位每年 ¥49。第一次和家人关联后免费体验 7 天。没开通或到期后，长辈自己的提醒和记录照常能用。
+- Audience: 需要按时吃药的长辈，照看父母用药的子女
 
 ## External channels
 
