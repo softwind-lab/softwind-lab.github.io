@@ -1,0 +1,109 @@
+/* 小药铃：中黄暖调，和 App 里的配色一致（中黄 #F9B723、深棕 #33191A、奶油色底 #FDF4EA） */
+:root {
+  --primary-color-rgb: 249, 183, 35;
+  --primary-color: rgb(var(--primary-color-rgb));
+  --ink: #33191a;
+  --bg-color-rgb: 253, 244, 234;
+  --bg-color: rgba(var(--bg-color-rgb), 1);
+  --nav-bg: rgba(var(--bg-color-rgb), 0.85);
+}
+
+.xiaoyaoling {
+  color: var(--ink);
+}
+
+.xiaoyaoling .hero {
+  background-image: linear-gradient(120deg, rgba(var(--primary-color-rgb), 0.35) 0%, var(--bg-color) 70%);
+}
+
+.xiaoyaoling .hero .section-content {
+  align-items: center;
+}
+
+.xiaoyaoling .hero h1 {
+  font-size: 5rem;
+}
+
+.xiaoyaoling .hero .slogan {
+  font-size: 2.4rem;
+  margin-bottom: 2.5rem;
+}
+
+.xiaoyaoling .hero .description {
+  color: #5a3f38;
+  margin-bottom: 2.5rem;
+}
+
+.xiaoyaoling .hero-image img {
+  width: 240px;
+  height: 240px;
+  border-radius: 54px;
+  box-shadow: 0 20px 50px rgba(51, 25, 26, 0.18);
+}
+
+.xiaoyaoling .coming-soon {
+  display: inline-block;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 500;
+  font-size: 1.125rem;
+}
+
+.xiaoyaoling .features .feature-icon {
+  color: #d05a00;
+}
+
+.xiaoyaoling .pricing {
+  background-color: rgba(var(--primary-color-rgb), 0.08);
+}
+
+.xiaoyaoling .pricing p {
+  line-height: 1.7;
+  max-width: 48rem;
+}
+
+.xiaoyaoling .price-table {
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  min-width: 18rem;
+}
+
+.xiaoyaoling .price-table td {
+  padding: 0.6rem 1.5rem 0.6rem 0;
+  border-bottom: 1px solid rgba(51, 25, 26, 0.12);
+}
+
+.xiaoyaoling .price-table td:last-child {
+  text-align: right;
+  font-weight: 600;
+  padding-right: 0;
+}
+
+.xiaoyaoling .faq-list .a {
+  line-height: 1.7;
+}
+
+.xiaoyaoling .contact a {
+  color: var(--ink);
+}
+
+.xiaoyaoling .contact .footer-links {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 48rem) {
+  .xiaoyaoling .hero h1 {
+    font-size: 3.2rem;
+  }
+
+  .xiaoyaoling .hero .slogan {
+    font-size: 1.6rem;
+  }
+
+  .xiaoyaoling .hero-image {
+    display: none;
+  }
+}

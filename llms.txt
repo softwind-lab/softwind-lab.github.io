@@ -1,6 +1,6 @@
 # SoftwindLab
 
-SoftwindLab 是一家专注于移动应用开发的产品工作室，产品方向包括专注学习、习惯养成、纪念日管理、情绪记录、时间计算工具与脑力训练。
+SoftwindLab 是一家专注于移动应用开发的产品工作室，产品方向包括专注学习、习惯养成、纪念日管理、情绪记录、时间计算工具、脑力训练与家庭用药提醒。
 
 Primary site: https://www.softwindlab.com/
 Sitemap: https://www.softwindlab.com/sitemap.xml
@@ -16,6 +16,7 @@ Detailed model context: https://www.softwindlab.com/llms-full.txt
 - [时算 Appointment](https://www.softwindlab.com/products/appointment): 家电预约时间计算器与小组件工具。
 - [TextPad](https://www.softwindlab.com/products/textpad): macOS 智能文本编辑与采集工具成。
 - [数字大脑 Number Mind](https://www.softwindlab.com/products/sudoku-escape/): 用数独、逻辑和推理来练的脑力训练：先做 5 分钟的脑力测试，练一阵再复测，看看变化（原名数字密室 Sudoku Escape）。
+- [小药铃](https://www.softwindlab.com/products/xiaoyaoling/): 给长辈用的吃药提醒和记录工具，按饭点和作息到点提醒；和家人关联后，家人能看到吃药情况、收到漏吃药的通知。
 
 ## Official channels
 
