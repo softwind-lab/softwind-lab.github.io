@@ -73,4 +73,4 @@ DaysCount 是一款桌面日期记录工具，通过卡通卡片和桌面小组�
 - 产品页：https://www.softwindlab.com/products/dayscount
 - App Store：https://apps.apple.com/cn/app/love-days-widget-dayscount/id1477486485
 - 邮件：<softwindlab@gmail.com>
-- 隐私政策：https://www.softwindlab.com/privacy
+- 隐私政策：https://www.softwindlab.com/products/dayscount/privacy
