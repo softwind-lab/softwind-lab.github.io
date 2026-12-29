@@ -34,9 +34,15 @@
   margin-bottom: 2.5rem;
 }
 
+.xiaoyaoling .hero-image {
+  flex-shrink: 0;
+}
+
 .xiaoyaoling .hero-image img {
+  display: block;
   width: 240px;
-  height: 240px;
+  height: auto;
+  aspect-ratio: 1 / 1;
   border-radius: 54px;
   box-shadow: 0 20px 50px rgba(51, 25, 26, 0.18);
 }
