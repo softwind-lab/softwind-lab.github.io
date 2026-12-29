@@ -116,7 +116,7 @@ SoftwindLab 是一个专注移动应用开发的独立产品工作室。
 
 - URL: https://www.softwindlab.com/products/xiaoyaoling/
 - Markdown source: https://www.softwindlab.com/products/xiaoyaoling.md
-- App Store: 即将上架
+- App Store: https://apps.apple.com/app/id6832134707
 - Privacy policy: https://www.softwindlab.com/products/xiaoyaoling/privacy
 - Terms: https://www.softwindlab.com/products/xiaoyaoling/terms
 - Category: 健康 / 吃药提醒 / 家庭照护

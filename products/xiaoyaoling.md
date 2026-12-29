@@ -4,7 +4,7 @@
 
 小药铃是给长辈用的吃药提醒和记录工具。按饭点和作息提醒吃药，记下每顿吃没吃。字大、按钮大，不用注册就能用。和家人关联以后，家人能看到今天的药吃了没有，漏吃时及时知道。
 
-下载方式：即将上架 App Store  
+下载方式：[App Store 下载](https://apps.apple.com/app/id6832134707)  
 隐私政策：[小药铃隐私政策](https://www.softwindlab.com/products/xiaoyaoling/privacy)  
 用户协议：[小药铃用户协议](https://www.softwindlab.com/products/xiaoyaoling/terms)
 
