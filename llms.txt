@@ -12,8 +12,8 @@ Detailed model context: https://www.softwindlab.com/llms-full.txt
 - [Habits](https://www.softwindlab.com/products/habits/): 习惯追踪应用，帮助用户建立长期稳定习惯。
 - [DaysCount](https://www.softwindlab.com/products/dayscount): 桌面上的可爱时间卡片，记录每一个闪亮的日子。
 - [Notlost](https://www.softwindlab.com/products/notlost/): 记事提醒 App：说一句或写一句就记下，标题写日期回车就能设成日程、截止和提醒。
-- [情绪日记 EmoRadar](https://www.softwindlab.com/products/emoradar): AI 辅助的情绪记录和分析工具。
-- [时算 Appointment](https://www.softwindlab.com/products/appointment): 家电预约时间计算器与小组件工具。
+- [像素心情 Moodpix](https://www.softwindlab.com/products/moodpix/): 像素年（Year in Pixels）心情日历：每天给当天选一个颜色，一年 365 格铺成一张心情年历。
+- [时算 Time Left](https://www.softwindlab.com/products/appointment/): 家电预约倒计时小组件：把洗衣机、电饭煲的剩余时间放到桌面上，抬眼就能看到。
 - [TextPad](https://www.softwindlab.com/products/textpad): macOS 智能文本编辑与采集工具成。
 - [数字大脑 Number Mind](https://www.softwindlab.com/products/sudoku-escape/): 用数独、逻辑和推理来练的脑力训练：先做 5 分钟的脑力测试，练一阵再复测，看看变化（原名数字密室 Sudoku Escape）。
 - [小药铃](https://www.softwindlab.com/products/xiaoyaoling/): 给长辈用的吃药提醒和记录工具，按饭点和作息到点提醒；和家人关联后，家人能看到吃药情况、收到漏吃药的通知。

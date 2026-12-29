@@ -82,19 +82,45 @@ SoftwindLab 是一个专注移动应用开发的独立产品工作室。
 - Pricing model: 免费最多 50 条（回收站与系统日历导入不算），其余功能均可用；会员一次买断、不限条数，无订阅。
 - Audience: 想随手记下想法和待办的人、不想打字用语音记事的人
 
-### 情绪日记 EmoRadar
+### 像素心情 Moodpix
 
-- URL: https://www.softwindlab.com/products/emoradar
-- Category: 情绪记录 / 心理健康
-- Description: EmoRadar 提供情绪记录、可视化分析和 AI 辅助洞察，帮助用户识别情绪规律。
-- Audience: 关注情绪状态和自我觉察的用户
+- URL: https://www.softwindlab.com/products/moodpix/
+- Markdown source: https://www.softwindlab.com/products/moodpix.md
+- App Store: https://apps.apple.com/app/id6744640175（商店名「像素心情 - 心情日历」/「Moodpix - Daily Mood Tracker」）
+- Privacy policy: https://www.softwindlab.com/products/moodpix/privacy
+- Former name: 情绪日记 EmoRadar（旧网址 /products/emoradar 已跳转到这里）
+- Category: 心情记录 / 像素年（Year in Pixels）
+- Positioning: 一天一格，一年一张心情年历。
+- Description: 像素年（Year in Pixels）的心情日历：每天给当天选一个颜色，一年 365 格铺满，就是一张只属于你的心情年历。点一下颜色就记下今天，想细记可以拖强度、加标签；节日会自动标在格子上。
+- Key features:
+  - 点一个心情就记下；可拖强度、加标签，心情和标签都能自己加
+  - 365 格铺成一张年历，节日自动标在格子上
+  - 年度像素格桌面组件（小、中、大三种尺寸），桌面上点一下就能记
+  - 统计、分析、年度报告，可生成分享卡
+  - 每日提醒；可选显示当天天气（WeatherKit）
+  - iCloud 同步；不用注册、无广告、不收集个人数据
+  - 支持 iPhone / iPad（iOS / iPadOS 18.6 及以上）；简体中文、英文、日文、韩文
+- Pricing model: 免费最多记录 30 天（按有记录的不同日期算），其余功能均免费；会员一次买断、不限记录天数，无订阅。满 30 天后只拦「新增今天」，改已有记录与补记历史不受影响。
+- Audience: 想每天记下心情的人、手账与像素年爱好者
 
-### 时算 Appointment
+### 时算 Time Left（到点）
 
-- URL: https://www.softwindlab.com/products/appointment
-- Category: 工具 / 时间计算
-- Description: 时算用于快速计算家电预约等时间区间，并支持小组件场景。
-- Audience: 需要高频进行预约时间换算的家庭用户
+- URL: https://www.softwindlab.com/products/appointment/
+- Markdown source: https://www.softwindlab.com/products/appointment.md
+- App Store: https://apps.apple.com/app/id6740846638（商店名「到点 - 预约时间计算」/「Time Left - Appliance Timer」/日文「あと何分」/韩文「몇 분」）
+- Privacy policy: https://www.softwindlab.com/products/appointment/privacy
+- Category: 工具 / 时间计算 / 小组件
+- Positioning: 把家电预约的剩余时间放到桌面上。
+- Description: 家电预约倒计时小组件：加一次小组件，之后不用打开 App，抬眼就能看到洗衣机、电饭煲还有多久到点。输入名称和目标时刻，倒计时自动算好；时间过了会自动滚到第二天同一时刻。
+- Key features:
+  - 桌面小组件常驻，剩余时间自动刷新
+  - 可添加多个小组件，每个独立选一条预约
+  - 输入名称和目标时刻就能设；时差、跨天自动算
+  - 时间过了滚到第二天同一时刻，每天自动循环
+  - 没有推送、不用注册、不用登录、免费无内购、不收集数据
+  - 支持 iPhone / iPad（iOS / iPadOS 18.6 及以上）；简体中文、英文、日文、韩文
+- Pricing model: 免费，无内购。
+- Audience: 用洗衣机、电饭煲、豆浆机等预约家电的家庭用户
 
 ### TextPad
 
