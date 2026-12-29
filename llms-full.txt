@@ -1,6 +1,6 @@
 # SoftwindLab Full Context
 
-Last updated: 2026-12-13
+Last updated: 2026-12-29
 Primary domain: https://www.softwindlab.com/
 Contact: mailto:softwindlab@gmail.com
 Privacy policy: https://www.softwindlab.com/privacy
@@ -81,13 +81,6 @@ SoftwindLab 是一个专注移动应用开发的独立产品工作室。
   - 支持 iPhone / iPad（iOS / iPadOS 18.6 及以上）；简体中文与英文
 - Pricing model: 免费最多 50 条（回收站与系统日历导入不算），其余功能均可用；会员一次买断、不限条数，无订阅。
 - Audience: 想随手记下想法和待办的人、不想打字用语音记事的人
-
-### 雨燕清单 SwiftList
-
-- URL: https://www.softwindlab.com/products/swiftlist
-- Category: 待办 / 清单 / 记录
-- Description: SwiftList 以时间轴方式组织备忘、待办、笔记和日程，支持标签和状态管理。
-- Audience: 轻量任务管理与记录用户
 
 ### 情绪日记 EmoRadar
 
