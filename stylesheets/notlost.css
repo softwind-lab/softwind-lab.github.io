@@ -1,0 +1,132 @@
+/* Notlost：主色取 App 默认紫 #7C5CFF；hero 背景图来自 App Store 产品页标题素材 */
+:root {
+  --primary-color-rgb: 124, 92, 255;
+  --primary-color: rgb(var(--primary-color-rgb));
+  --bg-color-rgb: 246, 243, 255;
+  --bg-color: rgba(var(--bg-color-rgb), 1);
+  --nav-bg: rgba(255, 255, 255, 0.85);
+}
+
+.notlost .hero {
+  background-color: #fff;
+}
+
+.notlost .hero-bg-blur {
+  filter: none;
+  object-position: center;
+  mask-image: linear-gradient(to right, transparent 16%, black 50%);
+  -webkit-mask-image: linear-gradient(to right, transparent 16%, black 50%);
+}
+
+.notlost .hero-bg-gradient {
+  background: linear-gradient(
+    to right,
+    #fff 0%,
+    #fff 28%,
+    rgba(255, 255, 255, 0.92) 42%,
+    rgba(255, 255, 255, 0.6) 58%,
+    rgba(255, 255, 255, 0.18) 76%,
+    transparent 92%
+  );
+}
+
+.notlost .hero h1 {
+  font-size: 5.5rem;
+}
+
+.notlost .hero .slogan {
+  font-size: 2.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.notlost .hero .description {
+  margin-bottom: 2rem;
+  max-width: 30rem;
+}
+
+.notlost .features .feature-icon {
+  color: var(--primary-color);
+}
+
+.notlost .screenshot-grid img {
+  border-radius: 20px;
+}
+
+.notlost .pricing {
+  background-color: rgba(var(--primary-color-rgb), 0.06);
+}
+
+.notlost .pricing p {
+  line-height: 1.7;
+  max-width: 48rem;
+}
+
+.notlost .price-table {
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  min-width: 18rem;
+}
+
+.notlost .price-table td {
+  padding: 0.6rem 1.5rem 0.6rem 0;
+  border-bottom: 1px solid rgba(var(--primary-color-rgb), 0.16);
+}
+
+.notlost .price-table td:last-child {
+  text-align: right;
+  font-weight: 600;
+  padding-right: 0;
+}
+
+.notlost .faq-list .a {
+  line-height: 1.7;
+}
+
+.notlost .contact .footer-links {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 64rem) {
+  .notlost nav .desktop-nav-links {
+    gap: 1rem;
+  }
+
+  .notlost nav .desktop-nav-links .nav-contact {
+    display: none;
+  }
+
+  .notlost nav .desktop-nav-links .cta-appstore {
+    margin-left: 0.5rem;
+  }
+}
+
+@media (max-width: 48rem) {
+  .notlost .hero h1 {
+    font-size: 3.6rem;
+  }
+
+  .notlost .hero .slogan {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+  }
+
+  .notlost .hero .description {
+    margin-bottom: 1.5rem;
+  }
+
+  .notlost .hero-bg-blur {
+    object-position: 68% center;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  .notlost .hero-bg-gradient {
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.96) 0%,
+      rgba(255, 255, 255, 0.93) 55%,
+      rgba(255, 255, 255, 0.86) 100%
+    );
+  }
+}
